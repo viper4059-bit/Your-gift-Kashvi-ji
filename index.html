@@ -1,0 +1,712 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Kashvi Ji ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #57205f, #16051f 75%);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* BACKGROUND */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 45px 45px;
+    opacity: .3;
+    animation: stars 20s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes stars {
+    to { transform: translateY(-100px); }
+}
+
+/* INTRO SCREEN */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: linear-gradient(135deg, #230c35, #711b66, #220c38);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: 1.2s;
+}
+
+.intro.hide {
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.2);
+}
+
+.intro h2 {
+    font-size: 55px;
+    color: #ffd5f3;
+    text-shadow: 0 0 30px #ff56c8;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    color: #ffe5f9;
+    font-size: 20px;
+}
+
+.open-btn {
+    margin-top: 35px;
+    padding: 17px 45px;
+    border: 2px solid white;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #ff4db8, #a13aff);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 30px #ff4db8;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.08); }
+}
+
+/* MAIN */
+
+.main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 100px 20px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.small-title {
+    letter-spacing: 7px;
+    color: #ffc8ed;
+    font-size: 15px;
+    animation: fadeUp 2s;
+}
+
+h1 {
+    margin: 20px 0;
+    font-size: clamp(45px, 7vw, 95px);
+    background: linear-gradient(90deg, #ff9bdc, white, #ffd166);
+    -webkit-background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 15px #ff55c8);
+    animation: titleGlow 2s infinite alternate;
+}
+
+@keyframes titleGlow {
+    to { filter: drop-shadow(0 0 35px #ff55c8); }
+}
+
+.name {
+    color: #ffb3e8;
+    font-size: clamp(35px, 5vw, 65px);
+    text-shadow: 0 0 25px #ff4dc4;
+    animation: nameFloat 3s infinite ease-in-out;
+}
+
+@keyframes nameFloat {
+    50% { transform: translateY(-10px); }
+}
+
+.message {
+    max-width: 750px;
+    font-size: 20px;
+    line-height: 1.9;
+    color: #f8dcff;
+    margin: 25px auto;
+    animation: fadeUp 3s;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* CAKE */
+
+.cake {
+    position: relative;
+    width: 200px;
+    height: 160px;
+    margin: 50px auto 30px;
+    animation: cakeBounce 2s infinite ease-in-out;
+}
+
+@keyframes cakeBounce {
+    50% { transform: translateY(-13px); }
+}
+
+.layer {
+    position: absolute;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #ed72a8, #ffdaed, #ed72a8);
+    box-shadow: 0 5px 0 #b7437b;
+}
+
+.layer1 {
+    width: 180px;
+    left: 10px;
+    bottom: 0;
+}
+
+.layer2 {
+    width: 150px;
+    left: 25px;
+    bottom: 43px;
+    background: linear-gradient(90deg, #9862d9, #e3b6ff, #9862d9);
+}
+
+.layer3 {
+    width: 120px;
+    left: 40px;
+    bottom: 86px;
+    background: linear-gradient(90deg, #ffc65c, #fff1a8, #ffc65c);
+}
+
+.candle {
+    position: absolute;
+    width: 10px;
+    height: 48px;
+    left: 95px;
+    top: -30px;
+    background: white;
+    border-radius: 5px;
+}
+
+.flame {
+    position: absolute;
+    width: 20px;
+    height: 25px;
+    top: -23px;
+    left: -5px;
+    background: #ffb000;
+    border-radius: 50% 50% 40% 40%;
+    box-shadow: 0 0 20px yellow, 0 0 40px orange;
+    animation: flame 0.3s infinite alternate;
+}
+
+@keyframes flame {
+    to { transform: scale(1.2) rotate(8deg); }
+}
+
+/* BUTTONS */
+
+button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    padding: 15px 35px;
+    margin: 12px;
+    border-radius: 50px;
+    font-size: 17px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff4eaf, #9d49ff);
+    box-shadow: 0 0 20px #ff55c8;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #ff55c8;
+}
+
+/* MUSIC */
+
+.music {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 20;
+    background: rgba(30, 5, 45, .9);
+    border: 1px solid #ff9bdf;
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #ff55c8;
+}
+
+.music p {
+    font-size: 12px;
+    color: #ffc9ed;
+    margin-bottom: 5px;
+}
+
+.music button {
+    margin: 0;
+    padding: 9px 20px;
+}
+
+/* BALLOONS */
+
+.balloon {
+    position: fixed;
+    bottom: -130px;
+    width: 65px;
+    height: 85px;
+    border-radius: 50%;
+    z-index: 1;
+    opacity: .8;
+    animation: fly 13s linear infinite;
+    pointer-events: none;
+}
+
+.balloon::after {
+    content: "";
+    position: absolute;
+    left: 32px;
+    bottom: -40px;
+    height: 40px;
+    border-left: 1px solid white;
+}
+
+@keyframes fly {
+    to { transform: translateY(-120vh) rotate(15deg); }
+}
+
+/* HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    color: #ff74cf;
+    font-size: 25px;
+    z-index: 1;
+    animation: heartFly 9s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes heartFly {
+    to {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* GALLERY */
+
+.gallery-section {
+    position: relative;
+    z-index: 2;
+    padding: 80px 5%;
+}
+
+.gallery-section h2 {
+    font-size: 45px;
+    color: #ffc3eb;
+    text-shadow: 0 0 20px #ff55c8;
+    margin-bottom: 15px;
+}
+
+.gallery {
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.photo {
+    height: 290px;
+    overflow: hidden;
+    border: 2px solid #ff9cde;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #d34cbb;
+    animation: photoFloat 3s infinite ease-in-out;
+}
+
+.photo:nth-child(2) { animation-delay: .5s; }
+.photo:nth-child(3) { animation-delay: 1s; }
+
+@keyframes photoFloat {
+    50% { transform: translateY(-12px); }
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.photo:hover img {
+    transform: scale(1.15);
+}
+
+/* SURPRISE */
+
+.surprise {
+    display: none;
+    padding: 35px;
+    max-width: 750px;
+    margin: 30px auto;
+    background: rgba(255,255,255,.08);
+    border: 1px solid #ff8edb;
+    border-radius: 25px;
+    box-shadow: 0 0 30px #d13fc4;
+    animation: fadeUp 1s;
+}
+
+.surprise h2 {
+    color: #ffc5ed;
+    margin-bottom: 15px;
+}
+
+.surprise p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+/* CONFETTI */
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    width: 9px;
+    height: 14px;
+    z-index: 50;
+    pointer-events: none;
+    animation: confettiFall 5s linear forwards;
+}
+
+@keyframes confettiFall {
+    to { transform: translateY(110vh) rotate(900deg); }
+}
+
+.footer {
+    position: relative;
+    z-index: 2;
+    padding: 25px;
+    color: #ffc8ed;
+}
+
+@media(max-width: 800px) {
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 500px) {
+    .gallery { grid-template-columns: 1fr; }
+    .music { top: 8px; right: 8px; }
+    .main { padding-top: 100px; }
+    .intro h2 { font-size: 38px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<!-- OPENING SCREEN -->
+
+<div class="intro" id="intro">
+    <h2>💖 Hey Kashvi Ji 💖</h2>
+    <p>Someone special has a surprise for you...</p>
+    <button class="open-btn" onclick="startBirthday()">
+        Open Your Surprise 🎁
+    </button>
+</div>
+
+<!-- MUSIC PLAYER -->
+
+<div class="music">
+    <p>🎵 Happy Birthday to You Ji</p>
+    <button id="musicBtn" onclick="toggleMusic()">▶ Play Music</button>
+</div>
+
+<!-- MAIN BIRTHDAY -->
+
+<section class="main">
+
+    <p class="small-title">TODAY IS YOUR SPECIAL DAY ✨</p>
+
+    <h1>HAPPY BIRTHDAY</h1>
+
+    <div class="name">Kashvi Ji ❤️</div>
+
+    <p class="message">
+        Dear Kashvi Ji,<br>
+        May your birthday be filled with endless happiness,
+        beautiful surprises, unlimited laughter and countless
+        unforgettable memories. May all your dreams come true
+        and may your smile shine brighter every day. 🌸<br>
+        You deserve all the happiness in this world! 💖
+    </p>
+
+    <!-- CAKE -->
+
+    <div class="cake">
+        <div class="layer layer1"></div>
+        <div class="layer layer2"></div>
+        <div class="layer layer3"></div>
+        <div class="candle">
+            <div class="flame"></div>
+        </div>
+    </div>
+
+    <h2 style="color:#ffd2f0">Make a Beautiful Wish! 🕯️</h2>
+
+    <button onclick="celebrate()">🎉 Celebrate Birthday</button>
+
+    <button onclick="showSurprise()">💌 Open Special Letter</button>
+
+    <div class="surprise" id="surprise">
+        <h2>💌 A Special Letter For Kashvi Ji</h2>
+        <p>
+            Dear Kashvi Ji,<br><br>
+            I hope this beautiful day brings a million reasons
+            to smile. Always keep shining, keep smiling and
+            never stop believing in your dreams.<br><br>
+            May every chapter of your life be more beautiful
+            than the last.<br><br>
+            Lots of love and best wishes! ❤️🌷<br><br>
+            HAPPY BIRTHDAY ONCE AGAIN! 🎂
+        </p>
+    </div>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="gallery-section">
+
+    <h2>📸 Beautiful Memories</h2>
+    <p>Some moments are meant to stay forever ❤️</p>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800"
+                 alt="Birthday celebration">
+        </div>
+
+        <div class="photo">
+            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800"
+                 alt="Birthday cake">
+        </div>
+
+        <div class="photo">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800"
+                 alt="Party celebration">
+        </div>
+
+    </div>
+
+</section>
+
+<div class="footer">
+    Created With Endless Love ❤️<br>
+    Especially For Kashvi Ji 🌹
+</div>
+
+<script>
+
+// COLORS
+
+const colors = [
+    "#ff4f91", "#8b5cf6", "#ffbe55",
+    "#36d1dc", "#ff6b6b", "#65e6a5"
+];
+
+// OPEN WEBSITE
+
+function startBirthday() {
+
+    document.getElementById("intro").classList.add("hide");
+
+    celebrate();
+
+    toggleMusic();
+}
+
+// BALLOONS
+
+for(let i = 0; i < 20; i++) {
+
+    let balloon = document.createElement("div");
+
+    balloon.className = "balloon";
+    balloon.style.left = Math.random() * 100 + "vw";
+    balloon.style.background = colors[i % colors.length];
+    balloon.style.animationDelay = Math.random() * 12 + "s";
+    balloon.style.animationDuration = 10 + Math.random() * 10 + "s";
+
+    document.body.appendChild(balloon);
+}
+
+// FLOATING HEARTS
+
+for(let i = 0; i < 20; i++) {
+
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDelay = Math.random() * 9 + "s";
+    heart.style.animationDuration = 6 + Math.random() * 8 + "s";
+
+    document.body.appendChild(heart);
+}
+
+// CONFETTI AND CELEBRATION
+
+function celebrate() {
+
+    for(let i = 0; i < 200; i++) {
+
+        let c = document.createElement("div");
+
+        c.className = "confetti";
+        c.style.left = Math.random() * 100 + "vw";
+        c.style.background = colors[
+            Math.floor(Math.random() * colors.length)
+        ];
+        c.style.animationDelay = Math.random() * 2 + "s";
+        c.style.animationDuration = 2 + Math.random() * 4 + "s";
+
+        document.body.appendChild(c);
+
+        setTimeout(() => c.remove(), 7000);
+    }
+}
+
+// SPECIAL LETTER
+
+function showSurprise() {
+
+    let letter = document.getElementById("surprise");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    celebrate();
+}
+
+// ORIGINAL BIRTHDAY MUSIC
+
+let audio = null;
+let gain = null;
+let playing = false;
+let timer = null;
+let index = 0;
+
+const melody = [
+    ["G4",.35],["G4",.35],["A4",.7],
+    ["G4",.7],["C5",.7],["B4",1.1],
+    ["G4",.35],["G4",.35],["A4",.7],
+    ["G4",.7],["D5",.7],["C5",1.1],
+    ["G4",.35],["G4",.35],["G5",.7],
+    ["E5",.7],["C5",.7],["B4",.7],
+    ["A4",1.1],
+    ["F5",.35],["F5",.35],["E5",.7],
+    ["C5",.7],["D5",.7],["C5",1.2]
+];
+
+const freq = {
+    G4:392, A4:440, B4:493.88,
+    C5:523.25, D5:587.33,
+    E5:659.25, F5:698.46, G5:783.99
+};
+
+function playNote() {
+
+    if(!playing) return;
+
+    let [note,duration] = melody[index];
+
+    let oscillator = audio.createOscillator();
+    let envelope = audio.createGain();
+
+    oscillator.type = "sine";
+    oscillator.frequency.value = freq[note];
+
+    envelope.gain.setValueAtTime(.0001,audio.currentTime);
+    envelope.gain.exponentialRampToValueAtTime(
+        .25,audio.currentTime+.04
+    );
+    envelope.gain.exponentialRampToValueAtTime(
+        .0001,audio.currentTime+duration*.85
+    );
+
+    oscillator.connect(envelope);
+    envelope.connect(gain);
+
+    oscillator.start();
+    oscillator.stop(audio.currentTime+duration);
+
+    index = (index+1) % melody.length;
+
+    timer = setTimeout(playNote,duration*1000+80);
+}
+
+async function toggleMusic() {
+
+    const btn = document.getElementById("musicBtn");
+
+    if(!audio) {
+
+        audio = new (
+            window.AudioContext || window.webkitAudioContext
+        )();
+
+        gain = audio.createGain();
+        gain.gain.value = .4;
+        gain.connect(audio.destination);
+    }
+
+    if(audio.state === "suspended") {
+        await audio.resume();
+    }
+
+    if(!playing) {
+
+        playing = true;
+        btn.innerText = "⏸ Pause Music";
+
+        playNote();
+
+    } else {
+
+        playing = false;
+        clearTimeout(timer);
+
+        btn.innerText = "▶ Play Music";
+    }
+}
+
+// INITIAL CELEBRATION
+
+setTimeout(celebrate,1500);
+
+</script>
+
+</body>
+</html>
